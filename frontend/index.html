@@ -1,0 +1,52 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IdeaCanvas - AI Creative Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>IdeaCanvas</h1>
+            <p>Transform your ideas into creative masterpieces with AI</p>
+        </header>
+
+        <div class="project-creator">
+            <h2>Start a New Project</h2>
+            <form id="projectForm">
+                <input type="text" id="projectTitle" placeholder="Project Title" required>
+                <textarea id="initialConcept" placeholder="Describe your initial idea..." required></textarea>
+                <button type="submit">Create Project</button>
+            </form>
+        </div>
+
+        <div id="projectWorkspace" class="hidden">
+            <div class="ai-tools">
+                <h3>AI Creative Tools</h3>
+                <div class="tool-grid">
+                    <button onclick="generateConcept()">Expand Concept</button>
+                    <button onclick="generateVisual()">Create Mood Board</button>
+                    <button onclick="generateAudience()">Analyze Audience</button>
+                    <button onclick="exportBrief()">Export Creative Brief</button>
+                </div>
+            </div>
+
+            <div class="results">
+                <div id="conceptResults" class="result-section"></div>
+                <div id="visualResults" class="result-section"></div>
+                <div id="audienceResults" class="result-section"></div>
+            </div>
+        </div>
+
+        <div id="briefExport" class="hidden">
+            <h3>Creative Brief</h3>
+            <pre id="briefContent"></pre>
+            <button onclick="downloadBrief()">Download PDF</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
